@@ -1,0 +1,4 @@
+interface:
+  display_name: "Second Brain Setup"
+  short_description: "Guided Obsidian second-brain vault setup."
+  default_prompt: "Use this skill to set up a personalized Obsidian second brain vault from a setup guide markdown file."
