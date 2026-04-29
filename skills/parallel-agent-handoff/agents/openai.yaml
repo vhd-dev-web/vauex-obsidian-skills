@@ -1,0 +1,4 @@
+interface:
+  display_name: "Parallel Agent Handoff"
+  short_description: "Markdown handoff for parallel agents."
+  default_prompt: "Set up a lightweight Markdown handoff system so Vauex, Codex, Claude, and Claudian can work in the same Obsidian vault without overwriting each other."
